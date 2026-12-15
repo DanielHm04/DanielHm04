@@ -14,9 +14,9 @@ remote.
 ## Certifications
 
 - **CompTIA Security+ (SY0-601)** - earned June 2024, valid through June 2027.
+- **CompTIA SecAI+ (CY0-001)** - earned December 2026.
 - **Hack The Box Certified Penetration Testing Specialist (CPTS)** - job-role path
   complete, exam pending.
-- Next: **CompTIA SecAI+**.
 
 ## Selected projects
 
